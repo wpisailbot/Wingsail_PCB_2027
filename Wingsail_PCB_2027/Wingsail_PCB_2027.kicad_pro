@@ -817,7 +817,7 @@
         "uuid": "bc6bd6c7-c298-4657-b7be-c4ac293f57b7"
       }
     ],
-    "used_designators": "R33-36,Boot1,J1,J8,S1,C2,C6-8,C26-27,C30-31,CN1,Battery1,LEDS1,JTAG1,RST1,Trim_Servo1,UART1,Wind_Vane1,Cell_Sens1",
+    "used_designators": "J1,J8,R33-36,Boot1,C2,C6-8,C26-27,C30-31,S1,CN1,Battery1,JTAG1,LEDS1,RST1,Trim_Servo1,UART1,Wind_Vane1,Cell_Sens1,IC2,U1",
     "variants": []
   },
   "sheets": [
