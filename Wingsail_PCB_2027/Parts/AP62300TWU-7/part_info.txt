@@ -1,0 +1,9 @@
+Manufacturer=Diodes Incorporated
+PartNumber=AP62300TWU-7
+PartCategory=Integrated Circuit
+PackageCategory=SOT23 (6-Pin)
+PinCount=6
+Version=2.1
+Released=2021-11-05 12:14:19
+Downloaded=2026-12-16 03:37:06
+3D=Y

@@ -1,0 +1,18 @@
+.AP62300TWU-7 :1 ;Conv DC-DC 4.2V to 18V Synchronous Step Down Single-Out 0.8V to 7V 3A 6-Pin TSOT-26 T/R
+SOT95P280X100-6N
+*STM IC
+*NGS
+*PLB 1="GND" 2="SW" 3="VIN" 4="FB" 5="EN" 6="BST"
+*MXP 6
+*DFN AP62300TWU-7
+~!Manufacturer_Name (Diodes Incorporated)
+~!Manufacturer_Part_Number (AP62300TWU-7)
+~!Mouser Part Number (621-AP62300TWU-7)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62300TWU-7?qs=vmHwEFxEFR9zCir%2F8nb3zg%3D%3D)
+~!Arrow Part Number (AP62300TWU-7)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/ap62300twu-7/diodes-incorporated?utm_currency=USD&region=europe)
+~!Link Datasheet (https://www.diodes.com//assets/Datasheets/AP62300_AP62301_AP62300T.pdf)
+~!Height (1mm)
+~!3D_Model (AP62300TWU-7)
+AP62300TWU-7
+1.1!U 2.1!U 3.1!U 6.1!U 5.1!U 4.1!U 

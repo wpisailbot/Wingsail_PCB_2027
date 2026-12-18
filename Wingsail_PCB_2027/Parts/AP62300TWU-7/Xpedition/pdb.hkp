@@ -1,0 +1,51 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "12666275/1520827/2.50/6/2/1"
+.Creator "SamacSys ECAD Model AP62300TWU-7"
+.Number "AP62300TWU-7"
+	..Name "AP62300TWU-7"
+		...Default
+	..Label "AP62300TWU-7"
+		...Default
+	..Desc "Conv DC-DC 4.2V to 18V Synchronous Step Down Single-Out 0.8V to 7V 3A 6-Pin TSOT-26 T/R"
+	..RefPrefix "IC"
+	..TopCell "SOT95P280X100-6N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Diodes Incorporated",	"Text"
+	..Prop "Manufacturer_Part_Number",	"AP62300TWU-7",	"Text"
+	..Prop "Mouser Part Number",	"621-AP62300TWU-7",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62300TWU-7?qs=vmHwEFxEFR9zCir%2F8nb3zg%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"AP62300TWU-7",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/ap62300twu-7/diodes-incorporated?utm_currency=USD&region=europe",	"Text"
+	..Prop "Description",	"Conv DC-DC 4.2V to 18V Synchronous Step Down Single-Out 0.8V to 7V 3A 6-Pin TSOT-26 T/R",	"Text"
+	..Prop "Datasheet Link",	"https://www.diodes.com//assets/Datasheets/AP62300_AP62301_AP62300T.pdf",	"Text"
+	..Prop "Height",	"1",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+		...SwapID	"P5"
+	..Symbol	"SamacSys:AP62300TWU-7"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"GND"
+			....PinName	"SW"
+			....PinName	"VIN"
+			....PinName	"FB"
+			....PinName	"EN"
+			....PinName	"BST"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"
+			....PinNumber	"6"

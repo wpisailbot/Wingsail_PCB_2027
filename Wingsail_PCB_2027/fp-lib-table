@@ -14,4 +14,6 @@
 	(lib (name "IND-SMD_L7.1-W6.6") (type "KiCad") (uri "${KIPRJMOD}/Parts/IND-SMD_L7.1-W6.6") (options "") (descr ""))
 	(lib (name "PTS636SM43") (type "KiCad") (uri "${KIPRJMOD}/Parts/PTS636SM43") (options "") (descr ""))
 	(lib (name "ESP32-S3-WROOM-1-N8R8") (type "KiCad") (uri "${KIPRJMOD}/Parts/ESP32-S3-WROOM-1-N8R8/KiCad") (options "") (descr ""))
+	(lib (name "AP62300TWU-7") (type "KiCad") (uri "${KIPRJMOD}/Parts/AP62300TWU-7/KiCad") (options "") (descr ""))
+	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/Parts/TPS2121RUXR/KiCad") (options "") (descr ""))
 )

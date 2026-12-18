@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "AP62300TWU-7"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-05-07-12:21:08)
+    (mountForm default
+        (footprintRef "SOT95P280X100-6N")
+        (spec "System")
+    )
+)

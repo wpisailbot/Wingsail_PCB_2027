@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'AP62300TWU_7'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Diodes Incorporated", "AP62300TWU-7" (!) = "", "SOT95P280X100-6N", "SOT23 (6-Pin)", "621-AP62300TWU-7", "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62300TWU-7?qs=vmHwEFxEFR9zCir%2F8nb3zg%3D%3D", "AP62300TWU-7", "https://www.arrow.com/en/products/ap62300twu-7/diodes-incorporated?utm_currency=USD&region=europe", "Conv DC-DC 4.2V to 18V Synchronous Step Down Single-Out 0.8V to 7V 3A 6-Pin TSOT-26 T/R", "https://www.diodes.com//assets/Datasheets/AP62300_AP62301_AP62300T.pdf", "1 mm"
+END_PART
+
+END.
