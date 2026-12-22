@@ -1,0 +1,45 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "389845/1520827/2.50/4/4/1"
+.Creator "SamacSys ECAD Model PWR263S-35-75R0F"
+.Number "PWR263S-35-75R0F"
+	..Name "PWR263S-35-75R0F"
+		...Default
+	..Label "PWR263S-35-75R0F"
+		...Default
+	..Desc "Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C"
+	..RefPrefix "R"
+	..TopCell "PWR263S3515R0F"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Bourns",	"Text"
+	..Prop "Manufacturer_Part_Number",	"PWR263S-35-75R0F",	"Text"
+	..Prop "Mouser Part Number",	"",	"Text"
+	..Prop "Mouser Price/Stock",	"",	"Text"
+	..Prop "Arrow Part Number",	"",	"Text"
+	..Prop "Arrow Price/Stock",	"",	"Text"
+	..Prop "Description",	"Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C",	"Text"
+	..Prop "Datasheet Link",	"https://docs.rs-online.com/ce5d/0900766b80f73c76.pdf",	"Text"
+	..Prop "Height",	"4.5",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+	..Symbol	"SamacSys:PWR263S-35-75R0F"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"1"
+			....PinName	"2"
+			....PinName	"3"
+			....PinName	"4"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"

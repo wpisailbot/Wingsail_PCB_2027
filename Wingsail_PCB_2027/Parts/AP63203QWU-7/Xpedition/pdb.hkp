@@ -1,0 +1,51 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "15925684/1520827/2.50/6/2/1"
+.Creator "SamacSys ECAD Model AP63203QWU-7"
+.Number "AP63203QWU-7"
+	..Name "AP63203QWU-7"
+		...Default
+	..Label "AP63203QWU-7"
+		...Default
+	..Desc "Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&R 3K"
+	..RefPrefix "D"
+	..TopCell "SOT95P280X100-6N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Diodes Incorporated",	"Text"
+	..Prop "Manufacturer_Part_Number",	"AP63203QWU-7",	"Text"
+	..Prop "Mouser Part Number",	"621-AP63203QWU-7",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP63203QWU-7?qs=doiCPypUmgGUCz8AKm90uw%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"AP63203QWU-7",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/ap63203qwu-7/diodes-incorporated.html?utm_currency=USD&region=nac",	"Text"
+	..Prop "Description",	"Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&R 3K",	"Text"
+	..Prop "Datasheet Link",	"https://www.diodes.com//assets/Datasheets/AP63200Q_AP63201Q_AP63203Q_AP63205Q.pdf",	"Text"
+	..Prop "Height",	"1",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+		...SwapID	"P5"
+	..Symbol	"SamacSys:AP63203QWU-7"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"FB"
+			....PinName	"EN"
+			....PinName	"VIN"
+			....PinName	"GND"
+			....PinName	"SW"
+			....PinName	"BST"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"
+			....PinNumber	"6"

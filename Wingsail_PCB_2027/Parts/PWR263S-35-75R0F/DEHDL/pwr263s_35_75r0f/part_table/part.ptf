@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'PWR263S_35_75R0F'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Bourns", "PWR263S-35-75R0F" (!) = "", "PWR263S3515R0F", "Other", "", "", "", "", "Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C", "https://docs.rs-online.com/ce5d/0900766b80f73c76.pdf", "4.5 mm"
+END_PART
+
+END.

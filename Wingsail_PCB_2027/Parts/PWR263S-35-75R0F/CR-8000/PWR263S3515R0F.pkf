@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "PWR263S3515R0F"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "PWR263S3515R0F")
+        (spec "default")
+    )
+)

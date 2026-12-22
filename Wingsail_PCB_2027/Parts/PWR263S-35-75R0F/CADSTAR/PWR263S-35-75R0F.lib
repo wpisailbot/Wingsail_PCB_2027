@@ -1,0 +1,18 @@
+.PWR263S-35-75R0F :1 ;Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C
+PWR263S3515R0F
+*STM R
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4"
+*MXP 4
+*DFN PWR263S-35-75R0F
+~!Manufacturer_Name (Bourns)
+~!Manufacturer_Part_Number (PWR263S-35-75R0F)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://docs.rs-online.com/ce5d/0900766b80f73c76.pdf)
+~!Height (4.5mm)
+~!3D_Model (PWR263S-35-75R0F)
+PWR263S-35-75R0F
+1.1!U 2.1!U 3.1!U 4.1!U 

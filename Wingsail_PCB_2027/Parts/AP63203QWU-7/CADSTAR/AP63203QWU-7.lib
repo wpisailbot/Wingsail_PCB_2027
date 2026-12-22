@@ -1,0 +1,18 @@
+.AP63203QWU-7 :1 ;Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&R 3K
+SOT95P280X100-6N
+*STM D
+*NGS
+*PLB 1="FB" 2="EN" 3="VIN" 4="GND" 5="SW" 6="BST"
+*MXP 6
+*DFN AP63203QWU-7
+~!Manufacturer_Name (Diodes Incorporated)
+~!Manufacturer_Part_Number (AP63203QWU-7)
+~!Mouser Part Number (621-AP63203QWU-7)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP63203QWU-7?qs=doiCPypUmgGUCz8AKm90uw%3D%3D)
+~!Arrow Part Number (AP63203QWU-7)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/ap63203qwu-7/diodes-incorporated.html?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.diodes.com//assets/Datasheets/AP63200Q_AP63201Q_AP63203Q_AP63205Q.pdf)
+~!Height (1mm)
+~!3D_Model (AP63203QWU-7)
+AP63203QWU-7
+1.1!U 2.1!U 3.1!U 6.1!U 5.1!U 4.1!U 

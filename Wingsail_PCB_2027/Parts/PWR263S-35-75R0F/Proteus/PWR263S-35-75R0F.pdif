@@ -1,0 +1,148 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "PWR263S-35-75R0F"
+   (description "Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C")
+   (family "RES")
+   (package "PWR263S3515R0F")
+   (attribute "Datasheet Link" "https://docs.rs-online.com/ce5d/0900766b80f73c76.pdf")
+   (attribute "Geometry.Height" "4.5mm")
+   (attribute "Manufacturer_Name" "Bourns")
+   (attribute "Manufacturer_Part_Number" "PWR263S-35-75R0F")
+   (attribute "Mouser Part Number" "")
+   (attribute "Mouser Price/Stock" "")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "PWR263S-35-75R0F")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+    (pin "3" 3 PS)
+    (pin "4" 4 PS)
+   )
+  )
+  (symbol "PWR263S-35-75R0F"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 600 100) (pt 600 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 800 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 800 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "PWR263S3515R0F"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -5.05 -4.4)
+      (pt 5.05 -4.4)
+      (pt 5.05 4.4)
+      (pt -5.05 4.4)
+      (pt -5.05 -4.4))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.05 2.25)
+      (pt -5.05 2.25)
+      (pt -5.05 -4.4)
+      (pt -5.05 -4.4)
+      (pt -5.05 2.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.05 -4.4)
+      (pt 5 -4.4)
+      (pt 5 -4.4)
+      (pt -5.05 -4.4)
+      (pt -5.05 -4.4))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt 5.05 -4.4)
+      (pt 5.05 -4.4)
+      (pt 5.05 2.25)
+      (pt 5.05 2.25)
+      (pt 5.05 -4.4))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -6.5 8.045)
+      (pt 6.5 8.045)
+      (pt 6.5 -10.955)
+      (pt -6.5 -10.955)
+      (pt -6.5 8.045))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -4.8 -7.7)
+      (arc (pt -4.800 -7.700) (pt -4.800 -7.750) (pt -4.700 -7.650) (start 180.0) (sweep 180.0))
+      (pt -4.7 -7.7)
+      (arc (pt -4.700 -7.700) (pt -4.800 -7.750) (pt -4.700 -7.650) (start 180.0) (sweep .0))
+      (pt -4.8 -7.7)
+      (arc (pt -4.800 -7.700) (pt -4.800 -7.750) (pt -4.700 -7.650) (start 180.0) (sweep 180.0))
+      (pt -4.7 -7.7))))
+   (leg 1 (pt -2.540 -7.840) (padstack 0))
+   (leg 2 (pt 2.540 -7.840) (padstack 0))
+   (leg 3 (pt 0.000 -0.225) (padstack 3))
+   (leg 4 (pt 0.000 5.035) (padstack 4))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 2.400 4.230 0 0 90.000))
+   )
+   (padstack 3
+    (plated false)
+    (pad (layer TCOP) (rectf 6.500 8.000 0 0 0.000))
+   )
+   (padstack 4
+    (plated false)
+    (pad (layer TCOP) (rectf 4.020 11.000 0 0 0.000))
+   )
+   (model "PWR263S-35-75R0F.stp"
+    (euler 90 0 180)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

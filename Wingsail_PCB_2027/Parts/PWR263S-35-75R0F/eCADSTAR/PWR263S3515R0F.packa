@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "PWR263S-35-75R0F"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-11-18-17:35:47)
+    (mountForm default
+        (footprintRef "PWR263S3515R0F")
+        (spec "System")
+    )
+)

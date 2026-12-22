@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PWR263S-35-75R0F
+D Bourns PWR263 Series Thick Film Surface Mount Fixed Resistor TO-263 Case 75 +/-1% 35W +/-100ppm/C
+K
+F https://docs.rs-online.com/ce5d/0900766b80f73c76.pdf
+$ENDCMP
+#
+#End Doc Library

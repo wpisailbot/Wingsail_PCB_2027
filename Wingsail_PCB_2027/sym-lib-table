@@ -15,4 +15,6 @@
 	(lib (name "ESP32-S3-WROOM-1-N8R8") (type "KiCad") (uri "${KIPRJMOD}/Parts/ESP32-S3-WROOM-1-N8R8/KiCad/ESP32-S3-WROOM-1-N8R8.kicad_sym") (options "") (descr ""))
 	(lib (name "AP62300TWU-7") (type "KiCad") (uri "${KIPRJMOD}/Parts/AP62300TWU-7/KiCad/AP62300TWU-7.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/Parts/TPS2121RUXR/KiCad/TPS2121RUXR.kicad_sym") (options "") (descr ""))
+	(lib (name "AP63203QWU-7") (type "KiCad") (uri "${KIPRJMOD}/Parts/AP63203QWU-7/KiCad/AP63203QWU-7.kicad_sym") (options "") (descr ""))
+	(lib (name "PWR263S-35-75R0F") (type "KiCad") (uri "${KIPRJMOD}/Parts/PWR263S-35-75R0F/KiCad/PWR263S-35-75R0F.kicad_sym") (options "") (descr ""))
 )

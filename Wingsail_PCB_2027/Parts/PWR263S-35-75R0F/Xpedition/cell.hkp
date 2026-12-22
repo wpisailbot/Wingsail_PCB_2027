@@ -1,0 +1,178 @@
+.FILETYPE CELL_LIBRARY
+.VERSION "02.50"
+.DATE "Monday, December 21, 2026 11:57 PM"
+
+.UNITS MM
+
+.PACKAGE_CELL "PWR263S3515R0F"
+ ..PACKAGE_GROUP DISCRETE_OTHER
+ ..MOUNT_TYPE SURFACE
+ ..NUMBER_LAYERS 12
+ ..PIN "1"
+  ...XY (-2.540,-7.840)
+  ...PADSTACK "r423_240"
+  ...ROTATION 90.000
+  ...PIN_OPTIONS NONE
+ ..PIN "2"
+  ...XY (2.540,-7.840)
+  ...PADSTACK "r423_240"
+  ...ROTATION 90.000
+  ...PIN_OPTIONS NONE
+ ..PIN "3"
+  ...XY (0.000,-0.225)
+  ...PADSTACK "r800_650"
+  ...ROTATION 0.000
+  ...PIN_OPTIONS NONE
+ ..PIN "4"
+  ...XY (0.000,5.035)
+  ...PADSTACK "r1100_402"
+  ...ROTATION 0.000
+  ...PIN_OPTIONS NONE
+ ..TEXT "Ref Des"
+  ...TEXT_TYPE REF_DES
+  ...DISPLAY_ATTR
+   ....XY (-0.000,-1.455)
+   ....TEXT_LYR SILKSCREEN_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST BOTTOM
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..TEXT "Part No"
+  ...TEXT_TYPE PARTNO
+  ...DISPLAY_ATTR
+   ....XY (-0.000,-1.455)
+   ....TEXT_LYR ASSEMBLY_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST TOP
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.2
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-5.050, -4.400)
+          (5.050, -4.400)
+          (5.050, 4.400)
+          (-5.050, 4.400)
+          (-5.050, -4.400)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-5.050, 2.250)
+          (-5.050, 2.250)
+          (-5.050, -4.400)
+          (-5.050, -4.400)
+          (-5.050, 2.250)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-5.050, -4.400)
+          (5.000, -4.400)
+          (5.000, -4.400)
+          (-5.050, -4.400)
+          (-5.050, -4.400)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (5.050, -4.400)
+          (5.050, -4.400)
+          (5.050, 2.250)
+          (5.050, 2.250)
+          (5.050, -4.400)
+ ..PLACEMENT_OUTLINE
+  ...HEIGHT 4.5
+  ...UNDERSIDE_SPACE 0
+  ...DISPLAY_WIDTH 0
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-6.500, 8.045)
+          (6.500, 8.045)
+          (6.500, -10.955)
+          (-6.500, -10.955)
+          (-6.500, 8.045)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-4.800, -7.700)
+          (-4.800, -7.700)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (-4.800, -7.700, 0)
+           (-4.75, -7.7, -0.05)
+           (-4.700, -7.700, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-4.700, -7.700)
+          (-4.700, -7.700)
+          (-4.700, -7.700)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (-4.700, -7.700, 0)
+           (-4.75, -7.7, -0.05)
+           (-4.800, -7.700, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-4.800, -7.700)
+          (-4.800, -7.700)
+          (-4.800, -7.700)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (-4.800, -7.700, 0)
+           (-4.75, -7.7, -0.05)
+           (-4.700, -7.700, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-4.700, -7.700)
+          (-4.700, -7.700)
