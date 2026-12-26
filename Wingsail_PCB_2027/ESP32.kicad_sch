@@ -1211,8 +1211,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J2"
-				(at -1.27 -2.5401 0)
+			(property "Reference" "UART1"
+				(at 2.286 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1222,8 +1222,8 @@
 					(justify right)
 				)
 			)
-			(property "Value" "Conn_01x04_Pin"
-				(at -1.27 -0.0001 0)
+			(property "Value" "UART"
+				(at 6.985 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1233,7 +1233,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1256,6 +1256,50 @@
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DigiKey Part Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey #" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1332,17 +1376,6 @@
 						(type outline)
 					)
 				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(polyline
 					(pts
 						(xy 1.27 2.54) (xy 0.8636 2.54)
@@ -1370,18 +1403,6 @@
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -1438,24 +1459,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "3.3V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4424,16 +4427,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 62.23) (xy 168.91 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7901eab6-9cce-4e29-a0a4-c56e286644b2")
-	)
-	(wire
-		(pts
 			(xy 95.25 92.71) (xy 100.33 92.71)
 		)
 		(stroke
@@ -5785,84 +5778,6 @@
 		(uuid "deeac034-5e2a-4c5a-9a25-af2cabf287d8")
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 168.91 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "058fe542-efce-4ef6-ad65-45b6aaef3d87")
-		(property "Reference" "#PWR023"
-			(at 168.91 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 168.91 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 168.91 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3dcc2d6-9e68-4100-95f3-a3eeb0d24afc")
-		)
-		(instances
-			(project "Wingsail_PCB_2027"
-				(path "/bc6bd6c7-c298-4657-b7be-c4ac293f57b7/5c1c20ae-7669-4809-9fa4-9ba7f359480a"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 229.87 125.73 0)
 		(unit 1)
@@ -6109,7 +6024,7 @@
 		(dnp no)
 		(uuid "13294e6e-86d7-4079-85fd-c1bd34de13f3")
 		(property "Reference" "UART1"
-			(at 174.752 59.69 0)
+			(at 171.704 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6120,7 +6035,7 @@
 			)
 		)
 		(property "Value" "UART"
-			(at 169.672 59.69 0)
+			(at 167.005 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6130,7 +6045,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
 			(at 173.99 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6215,9 +6130,6 @@
 		)
 		(pin "2"
 			(uuid "99a8940b-395c-46ba-a3cf-cf1290e63540")
-		)
-		(pin "4"
-			(uuid "ca6e9e1a-6ad4-43b9-b753-13a631826cc4")
 		)
 		(instances
 			(project "Wingsail_PCB_2027"
@@ -9531,7 +9443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
 			(at 191.77 130.81 0)
 			(hide yes)
 			(show_name no)
