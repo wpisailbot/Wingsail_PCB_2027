@@ -17,4 +17,6 @@
 	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/Parts/TPS2121RUXR/KiCad/TPS2121RUXR.kicad_sym") (options "") (descr ""))
 	(lib (name "AP63203QWU-7") (type "KiCad") (uri "${KIPRJMOD}/Parts/AP63203QWU-7/KiCad/AP63203QWU-7.kicad_sym") (options "") (descr ""))
 	(lib (name "PWR263S-35-75R0F") (type "KiCad") (uri "${KIPRJMOD}/Parts/PWR263S-35-75R0F/KiCad/PWR263S-35-75R0F.kicad_sym") (options "") (descr ""))
+	(lib (name "UJ20-C-H-G-SMT-1-P16-TR") (type "KiCad") (uri "${KIPRJMOD}/Parts/UJ20-C-H-G-SMT-1-P16-TR/UJ20-C-H-G-SMT-1-P16-TR.kicad_sym") (options "") (descr ""))
+	(lib (name "UJ20-C-H-G-SMT-P16-TR") (type "KiCad") (uri "${KIPRJMOD}/Parts/UJ20-C-H-G-SMT-P16-TR/UJ20-C-H-G-SMT-P16-TR.kicad_sym") (options "") (descr ""))
 )
